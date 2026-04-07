@@ -1,0 +1,7 @@
+logging:
+  level: INFO
+  loggers:
+    org.personal.dev: DEBUG
+
+appName: Log Streaming
+maxConnections: 100
